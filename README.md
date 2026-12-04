@@ -1,5 +1,10 @@
 # Dynamic Island for Windows
 
+> [!WARNING]
+> **This project is discontinued.** Dynamic Island is being rewritten in Rust, and all new development happens at **[riziry/DynamicIslandv2](https://github.com/riziry/DynamicIslandv2)**.
+>
+> This C#/WPF version won't get new features, bug fixes or releases. The existing releases still work, but please use the Rust version and open issues and pull requests there.
+
 A living notch for the top of your Windows screen. It sits quietly as a small pill (or a notch hanging from the top edge), reacts to what's happening on your PC, and opens into a set of pages: music, AI chat, timer, to-dos, a file shelf, system stats, mini games and more.
 
 Native WPF, a single `.exe`, no runtime to install (it uses the .NET Framework that ships with Windows).
@@ -256,7 +261,7 @@ Downloaded wallpapers go to your wallpaper folder (default `Pictures\Wallpapers`
 
 ## Contributing
 
-Issues and pull requests are welcome. Stick to the C# 5 rules listed under [Building from source](#building-from-source), run `build.bat` to make sure it still compiles, and say what you tested in the PR.
+This repository is no longer maintained and doesn't accept new issues or pull requests. Please contribute to the Rust version at [riziry/DynamicIslandv2](https://github.com/riziry/DynamicIslandv2) instead.
 
 ---
 
