@@ -1,7 +1,7 @@
 # Dynamic Island for Windows
 
 > [!WARNING]
-> **This project is discontinued.** Dynamic Island is being rewritten in Rust, and all new development happens at **[riziry/DynamicIslandv2](https://github.com/riziry/DynamicIslandv2)**.
+> **This project is discontinued.** Dynamic Island is being rewritten in Rust, and all new development happens at **[riziry/DynamicIslandv2](https://github.com/riziry/FluxIsland)**.
 >
 > This C#/WPF version won't get new features, bug fixes or releases. The existing releases still work, but please use the Rust version and open issues and pull requests there.
 
